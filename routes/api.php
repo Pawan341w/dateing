@@ -90,5 +90,5 @@ Route::middleware('auth:sanctum')->group(function () {
 
 
 
-
+Route::get('', [ContentController::class,'']);
 });

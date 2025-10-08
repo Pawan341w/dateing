@@ -14,7 +14,6 @@ use App\Http\Controllers\Agora\AgoraController;
 |
 */
 // Route::get('/agora/token', [AgoraController::class, 'getToken']);
-
 Route::get('/', function () {
     return view('admin.layouts.app');
 });
@@ -38,3 +37,5 @@ Route::get('users', function () {
 Route::get('call', function () {
     return view('test.call');
 });
+
+
